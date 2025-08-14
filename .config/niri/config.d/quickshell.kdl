@@ -1,0 +1,2 @@
+// Niri spawn quickshell
+spawn "systemctl --user start quickshell.service"
